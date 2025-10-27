@@ -129,6 +129,6 @@ Si deseas contribuir al proyecto:
 Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
 
 ## Contacto
-- Desarrollador: [Tu Nombre]
-- Email: [tu@email.com]
-- GitHub: [@tu-usuario]
+- Desarrollador: Laura Rosas
+- Email: laurayinethrosas@gmail.com
+- GitHub: lrossas9
